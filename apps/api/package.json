@@ -1,0 +1,13 @@
+{
+  "name": "stylevista-api",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "@stylevista/types": "workspace:*"
+  }
+}
